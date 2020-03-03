@@ -56,3 +56,7 @@ spring:
     hikari:
       jdbc-url: jdbc:h2:mem://localhost/~/testdb;MODE=MYSQL
 ```
+
+## 참고
+
+https://github.com/jojoldu/freelec-springboot2-webservice/issues/67#issuecomment-566523952
