@@ -47,7 +47,6 @@ val document: Document = Jsoup.connect("https://jsoup.org/cookbook/input/load-do
 ```
 val code = document.getElementsByClass("prettyprint")
 println(code[0].html())
-
 ```
 
 4. 결과물
