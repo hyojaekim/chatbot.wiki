@@ -23,6 +23,8 @@
 
 [해당 URL](https://jsoup.org/cookbook/)에서 해결책인 아래의 코드를 가져와보자.
 
+---
+
 ```
 Document doc = Jsoup.connect("http://example.com/").get();
 String title = doc.title();
