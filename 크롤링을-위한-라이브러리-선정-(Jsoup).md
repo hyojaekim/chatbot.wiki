@@ -36,3 +36,23 @@ String title = doc.title();
 implementation("org.jsoup:jsoup:1.13.1")
 ```
 
+2. url로 대상 선정 및 로드
+
+```
+val document: Document = Jsoup.connect("https://jsoup.org/cookbook/input/load-document-from-url").get()
+```
+
+3. class로 데이터 분석 및 수집
+
+```
+val code = document.getElementsByClass("prettyprint")
+println(code[0].html())
+
+```
+
+4. 결과물
+
+```
+Document doc = Jsoup.connect("http://example.com/").get();
+String title = doc.title();
+```
