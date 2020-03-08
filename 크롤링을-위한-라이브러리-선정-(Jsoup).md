@@ -21,7 +21,7 @@
 ### Example
 [Jsoup 공식문서](https://jsoup.org/cookbook/)를 원하는 부분을 가져와보자.
 
-[해당 URL](https://jsoup.org/cookbook/)에서 해결책인 아래의 코드를 가져와보자.
+[해당 URL](https://jsoup.org/cookbook/input/load-document-from-url)에서 해결책인 아래의 코드를 가져와보자.
 
 ```
 Document doc = Jsoup.connect("http://example.com/").get();
