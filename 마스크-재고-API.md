@@ -15,13 +15,12 @@
   ...
 ```
 
-count: 전체 가게 개수
-stores[]: 가게 정보
+* count: 전체 가게 개수
+* stores[]: 가게 정보
 
-addr: 주소
-created_at: 데이터 생성 일자
-name: 가게 이름
-remain_stat: 재고 상태
-(plenty:100개  이상 / some: 30개 이상 / few: 2개 이상 30개 미만 / empty: 1개 이하 / break: 판매 중지)
-stock_at: 입고 시간
-type: 판매처 유형(01: 약국, 02: 우체국, 03: 농협)
+* addr: 주소
+* created_at: 데이터 생성 일자
+* name: 가게 이름
+* remain_stat: 재고 상태 (plenty:100개  이상 / some: 30개 이상 / few: 2개 이상 30개 미만 / empty: 1개 이하 / break: 판매 중지)
+* stock_at: 입고 시간
+* type: 판매처 유형(01: 약국, 02: 우체국, 03: 농협)
