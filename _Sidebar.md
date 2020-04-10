@@ -1,6 +1,7 @@
 ## KDU
 * [시나리오](https://github.com/hyojaekim/chatbot/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 * [응답 처리](https://github.com/hyojaekim/chatbot/wiki/%EC%9D%91%EB%8B%B5-%EC%B2%98%EB%A6%AC)
+* [사용자 피드백](https://github.com/hyojaekim/chatbot/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%BC%EB%93%9C%EB%B0%B1)
 
 ### 고민거리
 * [DB 방언 문제](https://github.com/hyojaekim/chatbot/wiki/DB-%EB%B0%A9%EC%96%B8-%EB%AC%B8%EC%A0%9C-(MySQL5InnoDBDialect-Deprecated))
